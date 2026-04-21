@@ -1,0 +1,4 @@
+capture/
+.index.json
+.embeddings.json
+*.tmp
