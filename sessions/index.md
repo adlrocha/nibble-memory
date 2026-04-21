@@ -1,13 +1,12 @@
 # Memory Index
 
-*Last updated: 2026-04-21T09:34:07.310552233+00:00 · 0 memories, 1 active lessons*
+*Last updated: 2026-04-21T09:34:07.317666124+00:00 · 0 memories, 0 active lessons*
 
 ## Recent Sessions
 
 | Date | Project | Summary |
 |------|---------|--------|
 
-## Active Lessons (1)
+## Active Lessons (0)
 
-1. **[medium]** [lesson_id: 6196d8a7-9927-490c-a212-2edb1be082ff](lessons/2026-04-21_6196d8a7_impl_bug.md)
 
