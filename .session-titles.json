@@ -1,46 +1,202 @@
 {
-  "019db980-c521-7198-83c2-0e3af153130b": {
-    "title": "When I install from scratch in a new linux box, there may…",
-    "generated_at": "2026-04-27T09:41:30.377780014Z"
+  "3fb33dbf-30fe-5e1a-a46f-a4aa4cfc8670": {
+    "title": "I want to start suporting the pi coding agent (https://pi…",
+    "generated_at": "2026-04-27T12:51:25.631917035Z"
   },
-  "019dba62-875c-7060-9f26-26855622005a": {
-    "title": "Can you give me an overview of the features implemented i…",
-    "generated_at": "2026-04-27T09:41:30.377480435Z"
+  "019daa61-3906-75d0-a22f-a2b5b024f9f5": {
+    "title": "I use hermes agent with llama-server-cpp. It would be gre…",
+    "generated_at": "2026-04-27T12:51:25.631211509Z"
   },
   "adc6d36d-766d-42eb-894a-597cc1304ebe": {
     "title": "Untitled session",
     "generated_at": "2026-04-27T09:41:30.377738823Z"
   },
-  "8b612f54-9c9d-58b0-81cc-455164c75cc5": {
-    "title": "I am working on the draft for the hermes agent post from …",
-    "generated_at": "2026-04-27T09:41:30.377651522Z"
+  "993647df-5e7d-4b3f-b422-ca034c4efb15": {
+    "title": "Untitled session",
+    "generated_at": "2026-04-27T12:51:25.632095987Z"
   },
-  "019daae5-839f-75fa-b734-0348fe29aa11": {
-    "title": "Do you see my AI factory harness for software development…",
-    "generated_at": "2026-04-27T09:41:30.378104893Z"
+  "1be75327-1318-4b92-8355-f58bbc433076": {
+    "title": "Pam, Can you add a task to request a dump of all tax docs…",
+    "generated_at": "2026-04-27T12:51:25.633060602Z"
   },
-  "4788057a": {
-    "title": "Shouldn't install be launching the memory config wizard? …",
-    "generated_at": "2026-04-27T09:41:30.377993143Z"
+  "019da9ea-5641-72b2-9a89-a6f3f9f84c33": {
+    "title": "For some reason I've broken my pi configuration. Before I…",
+    "generated_at": "2026-04-27T12:51:25.631627897Z"
   },
-  "014db269-360f-464d-85b0-dee4a8b0f160": {
-    "title": "Can you give me a title and subtitle for this post draft,…",
-    "generated_at": "2026-04-27T09:41:30.377714496Z"
+  "a463e540-f2b9-4a23-9e0e-d6dcd89453c4": {
+    "title": "Something is wrong in message injection from Telegram in …",
+    "generated_at": "2026-04-27T12:51:25.632385265Z"
+  },
+  "7b293464-1b54-49a0-946b-bb1977767084": {
+    "title": "Can you tell me what file configures a fixed IP? I am sta…",
+    "generated_at": "2026-04-27T12:51:25.634844799Z"
+  },
+  "019dba62-875c-7060-9f26-26855622005a": {
+    "title": "Can you give me an overview of the features implemented i…",
+    "generated_at": "2026-04-27T09:41:30.377480435Z"
+  },
+  "4c1b2509-e57e-4edd-8945-b90793003a2d": {
+    "title": "Untitled session",
+    "generated_at": "2026-04-27T12:51:25.632769120Z"
+  },
+  "019da9f1-68f3-765c-a917-0708b0f1219f": {
+    "title": "I've changed GLM_API_KEY by ZAI_API_KEY so it can be pick…",
+    "generated_at": "2026-04-27T12:51:25.631651834Z"
+  },
+  "5c50d4e1-c74c-404c-8b05-9c0dcec2ef78": {
+    "title": "$tasks",
+    "generated_at": "2026-04-27T12:51:25.635507972Z"
+  },
+  "ac5038e6-96f2-42fd-85f3-b48b81063a72": {
+    "title": "Untitled session",
+    "generated_at": "2026-04-27T12:51:25.632226113Z"
+  },
+  "45ec2537-b516-495d-a2f0-eebd9f8a64ba": {
+    "title": "I am trying to be able to take more and more projects, an…",
+    "generated_at": "2026-04-27T12:51:25.635573581Z"
+  },
+  "5888cd37-6a09-4d61-8ddb-a5250c2ea4f6": {
+    "title": "Create an Agent with subagent_type \"statusline-setup\" and…",
+    "generated_at": "2026-04-27T12:51:25.632659985Z"
+  },
+  "019db980-c521-7198-83c2-0e3af153130b": {
+    "title": "When I install from scratch in a new linux box, there may…",
+    "generated_at": "2026-04-27T09:41:30.377780014Z"
+  },
+  "c5a80d71-14b5-44a4-a647-b47461ac77ec": {
+    "title": "Untitled session",
+    "generated_at": "2026-04-27T12:51:25.633368728Z"
+  },
+  "339e8e6e-0ef4-477c-801f-f7512086e632": {
+    "title": "Here are the three repos for Baselight. Can you make an a…",
+    "generated_at": "2026-04-27T12:51:25.635369680Z"
+  },
+  "2d16f080-d9ad-47dc-a966-e7f0e93a5f14": {
+    "title": "Untitled session",
+    "generated_at": "2026-04-27T12:51:25.632831021Z"
+  },
+  "c0c221c8-4cef-41fc-a7e2-2ac67767d1d0": {
+    "title": "Ok, Jim, time to draft the next post. As always, I want a…",
+    "generated_at": "2026-04-27T12:51:25.633156691Z"
+  },
+  "81602db6-cb50-43dc-8c0d-4b17bf8df693": {
+    "title": "hello",
+    "generated_at": "2026-04-27T12:51:25.635773504Z"
+  },
+  "0c800076-7ba7-47e2-ae26-f5ccb8c4e4ac": {
+    "title": "We did a complete refactor of the code to remove a lot of…",
+    "generated_at": "2026-04-27T12:51:25.632581661Z"
+  },
+  "fd0937ee-f25b-5501-aabb-3a0895a59fbc": {
+    "title": "We've finalised the design for the first version of shell…",
+    "generated_at": "2026-04-27T12:51:25.635888971Z"
   },
   "90ba0ba3-c602-4e7d-b471-c543646cd990": {
     "title": "We are starting to get the designs artefacts for the app …",
     "generated_at": "2026-04-27T09:44:45.682947426Z"
   },
+  "fc0f49fd-1242-4847-ad15-18f13ff000d8": {
+    "title": "I want to change llm providers, I am currently running ll…",
+    "generated_at": "2026-04-27T12:51:25.633312447Z"
+  },
+  "31071fba-e670-4d4c-aaee-4b3c5f18dcc9": {
+    "title": "Jim, time to create the draft for this week's post. The h…",
+    "generated_at": "2026-04-27T12:51:25.635708797Z"
+  },
+  "d19635b2-9884-5e6a-98fe-96538aac9d3f": {
+    "title": "Malone, I found this information that Matt Levine shares …",
+    "generated_at": "2026-04-27T12:51:25.632068974Z"
+  },
+  "019daae5-839f-75fa-b734-0348fe29aa11": {
+    "title": "Do you see my AI factory harness for software development…",
+    "generated_at": "2026-04-27T09:41:30.378104893Z"
+  },
+  "2da0033b-bd67-4c51-9c8b-be1998b68f50": {
+    "title": "Untitled session",
+    "generated_at": "2026-04-27T12:51:25.632939194Z"
+  },
+  "24e89ca8-5001-47fb-bdcb-612b3ec4ae59": {
+    "title": "I uploaded to the design the full home layout for desktop…",
+    "generated_at": "2026-04-27T12:51:25.630806252Z"
+  },
+  "a96a2027-75b4-4e84-8db1-37bbbb6e952c": {
+    "title": "I know you created a plan for a pocket device, but I had …",
+    "generated_at": "2026-04-27T12:51:25.635086434Z"
+  },
+  "4788057a": {
+    "title": "Shouldn't install be launching the memory config wizard? …",
+    "generated_at": "2026-04-27T09:41:30.377993143Z"
+  },
   "5e206324-fc5b-4aee-a298-7e2bcb314f63": {
     "title": "Can you update the direct pyhton execution messages in th…",
     "generated_at": "2026-04-27T09:41:30.377600852Z"
+  },
+  "019da9f7-f15b-72c9-b56b-4477bf8a8bcf": {
+    "title": "Where is the config directory for pi coding agent located?",
+    "generated_at": "2026-04-27T12:51:25.631550615Z"
+  },
+  "1447b9e1-2737-5d00-b13e-9a64c3e7eb79": {
+    "title": "Hemos decidido que vamos a elegir como partner de mercado…",
+    "generated_at": "2026-04-27T12:51:25.634718931Z"
+  },
+  "e00413cb": {
+    "title": "Any idea why I am getting the following error when instal…",
+    "generated_at": "2026-04-27T09:41:30.377817789Z"
+  },
+  "0da1b788-e092-4cb3-8f2f-1da44e4aa51d": {
+    "title": "Create an Agent with subagent_type \"statusline-setup\" and…",
+    "generated_at": "2026-04-27T12:51:25.632715113Z"
+  },
+  "542104d6-00f6-4120-9647-4cfeeb5f583b": {
+    "title": "Untitled session",
+    "generated_at": "2026-04-27T12:51:25.632991897Z"
+  },
+  "5ee6ca19-2580-4f90-b1e1-10cff16c624a": {
+    "title": "there is an auto resert service installed from a change t…",
+    "generated_at": "2026-04-27T12:51:25.632202095Z"
+  },
+  "014db269-360f-464d-85b0-dee4a8b0f160": {
+    "title": "Can you give me a title and subtitle for this post draft,…",
+    "generated_at": "2026-04-27T09:41:30.377714496Z"
+  },
+  "8a1cb070-91c3-4d98-b93e-980d93a272db": {
+    "title": "Where are the credentials for nibble (telegram bot) store…",
+    "generated_at": "2026-04-27T12:51:25.635436421Z"
+  },
+  "ea06105b": {
+    "title": "Untitled session",
+    "generated_at": "2026-04-27T12:51:25.631514434Z"
+  },
+  "630990ae-ea6b-4261-8960-935c066256bf": {
+    "title": "c",
+    "generated_at": "2026-04-27T12:51:25.632442508Z"
+  },
+  "a2c0fa2d-17bc-46d3-b153-624c5aed3d0f": {
+    "title": "I use tuta.com as my main provider, and I have a newslett…",
+    "generated_at": "2026-04-27T12:51:25.635020444Z"
+  },
+  "3354e677-7c61-5c06-810b-30aa33a1c80c": {
+    "title": "hello, this is a test",
+    "generated_at": "2026-04-27T12:51:25.632889125Z"
+  },
+  "8b612f54-9c9d-58b0-81cc-455164c75cc5": {
+    "title": "I am working on the draft for the hermes agent post from …",
+    "generated_at": "2026-04-27T09:41:30.377651522Z"
+  },
+  "86a276fc-e514-5793-8dbf-fd414156df29": {
+    "title": "Create an Agent with subagent_type \"statusline-setup\" and…",
+    "generated_at": "2026-04-27T12:51:25.631698385Z"
   },
   "019db95e-54b7-77d6-93a2-9840479ee24e": {
     "title": "With all that you know about shellment, can you share the…",
     "generated_at": "2026-04-27T09:41:30.377875813Z"
   },
-  "e00413cb": {
-    "title": "Any idea why I am getting the following error when instal…",
-    "generated_at": "2026-04-27T09:41:30.377817789Z"
+  "24cd2e50-ecce-5f98-be56-160b1dfb7d1c": {
+    "title": "I made some changes in claude's statusline that I like an…",
+    "generated_at": "2026-04-27T12:51:25.632171686Z"
+  },
+  "f128574f-1935-45a2-8a38-eec77411ff16": {
+    "title": "I think I am bloating with features nibble right now, can…",
+    "generated_at": "2026-04-27T12:51:25.631987844Z"
   }
 }
